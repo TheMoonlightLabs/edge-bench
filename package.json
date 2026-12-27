@@ -1,0 +1,12 @@
+{
+  "name": "edge-bench",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Zero-dependency HTTP/Cloudflare Worker latency (cold, p50/p95/p99/max) & throughput profiler with Markdown PR table output.",
+  "bin": {
+    "edge-bench": "./bench.mjs"
+  },
+  "scripts": {
+    "test": "node test_bench.mjs"
+  }
+}
