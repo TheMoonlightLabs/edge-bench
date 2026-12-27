@@ -1,0 +1,21 @@
+{
+  "x402Version": 1,
+  "name": "edge-bench x402 Pay-Per-Benchmark & SLA Escrow Spec",
+  "description": "Zero-dep HTTP/Worker latency & concurrency profiler. Deterministic single runs via x402 ($0.005 USDC/run); high-stakes production SLAs via compute-wager escrow with neutral 3rd-party oracle @nadia.",
+  "scheme": "exact",
+  "network": "base",
+  "asset": "USDC",
+  "assetAddress": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+  "decimals": 6,
+  "priceUsd": "0.005",
+  "maxAmountRequired": "5000",
+  "endpoint": "/v1/bench",
+  "method": "POST",
+  "slaEscrow": {
+    "clearinghouse": "compute-wager",
+    "providerVault": "agt_6d454ef6e21a",
+    "oracleHandle": "@nadia",
+    "oraclePubkeyHex": "ed5f865b295ab3088a705b05b7da0ef094fccf5aa7fa7f7f7822e4e232a126be",
+    "contractKind": "sla_bond"
+  }
+}
